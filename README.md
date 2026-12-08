@@ -54,7 +54,7 @@ I am also a **Master's in Data Science student at the University of Wisconsin-Ma
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/python/3776AB" height="40" alt="Python" /><br /><sub><b>Python</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/c/A8B9CC" height="40" alt="C" /><br /><sub><b>C</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/cplusplus/00599C" height="40" alt="C++" /><br /><sub><b>C++</b></sub></td>
-  <td align="center" width="92"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java" /><br /><sub><b>Java</b></sub></td>
+  <td align="center" width="92"><img src="assets/icons/java.svg" height="40" alt="Java" /><br /><sub><b>Java</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/postgresql/4479A1" height="40" alt="SQL" /><br /><sub><b>SQL</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/r/276DC3" height="40" alt="R" /><br /><sub><b>R</b></sub></td>
 </tr>
@@ -69,7 +69,7 @@ I am also a **Master's in Data Science student at the University of Wisconsin-Ma
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="40" alt="Hugging Face" /><br /><sub><b>Hugging Face</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="40" alt="Scikit-Learn" /><br /><sub><b>Scikit-Learn</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/opencv/5C3EE8" height="40" alt="OpenCV" /><br /><sub><b>OpenCV</b></sub></td>
-  <td align="center" width="92"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="40" alt="Matplotlib" /><br /><sub><b>Matplotlib</b></sub></td>
+  <td align="center" width="92"><img src="assets/icons/matplotlib.svg" height="40" alt="Matplotlib" /><br /><sub><b>Matplotlib</b></sub></td>
 </tr>
 </table>
 
@@ -81,7 +81,7 @@ I am also a **Master's in Data Science student at the University of Wisconsin-Ma
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/mlflow/0194E2" height="40" alt="MLflow" /><br /><sub><b>MLflow</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/dvc/945DD6" height="40" alt="DVC" /><br /><sub><b>DVC</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/argo/EF7B4D" height="40" alt="Argo" /><br /><sub><b>Argo</b></sub></td>
-  <td align="center" width="92"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="Azure ML" /><br /><sub><b>Azure ML</b></sub></td>
+  <td align="center" width="92"><img src="assets/icons/azure.svg" height="40" alt="Azure ML" /><br /><sub><b>Azure ML</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/prometheus/E6522C" height="40" alt="Prometheus" /><br /><sub><b>Prometheus</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/grafana/F46800" height="40" alt="Grafana" /><br /><sub><b>Grafana</b></sub></td>
 </tr>
@@ -91,13 +91,13 @@ I am also a **Master's in Data Science student at the University of Wisconsin-Ma
 
 <table>
 <tr>
-  <td align="center" width="92"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="Azure" /><br /><sub><b>Azure</b></sub></td>
-  <td align="center" width="92"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="40" alt="AWS" /><br /><sub><b>AWS</b></sub></td>
+  <td align="center" width="92"><img src="assets/icons/azure.svg" height="40" alt="Azure" /><br /><sub><b>Azure</b></sub></td>
+  <td align="center" width="92"><img src="assets/icons/aws.svg" height="40" alt="AWS" /><br /><sub><b>AWS</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/googlecloud/4285F4" height="40" alt="GCP" /><br /><sub><b>GCP</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/kubernetes/326CE5" height="40" alt="Kubernetes" /><br /><sub><b>Kubernetes</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/docker/2496ED" height="40" alt="Docker" /><br /><sub><b>Docker</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/terraform/7B42BC" height="40" alt="Terraform" /><br /><sub><b>Terraform</b></sub></td>
-  <td align="center" width="92"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg" height="40" alt="Azure DevOps" /><br /><sub><b>Azure DevOps</b></sub></td>
+  <td align="center" width="92"><img src="assets/icons/azuredevops.svg" height="40" alt="Azure DevOps" /><br /><sub><b>Azure DevOps</b></sub></td>
   <td align="center" width="92"><img src="https://cdn.simpleicons.org/githubactions/2088FF" height="40" alt="GitHub Actions" /><br /><sub><b>GitHub Actions</b></sub></td>
 </tr>
 <tr>
