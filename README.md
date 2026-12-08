@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,25,30&height=280&section=header&text=Nikhil%20Adyapak&fontSize=80&animation=fadeIn&fontAlignY=35&desc=ML%20Systems%20%7C%20MLOps%20%7C%20AI%20Intern%20%40%20Ciroos%20%7C%20Ex-Senior%20SWE%20%40%20Bosch%20%7C%20MS%20Data%20Science%20%40%20UW-Madison&descSize=16&descAlignY=58&descAlign=50" alt="Header" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,25,30&height=280&section=header&text=Nikhil%20Adyapak&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%2C%20AI%2FML%20%7C%20AI%20Intern%20%40%20Ciroos%20%7C%20Ex-Senior%20SWE%20%40%20Bosch%20%7C%20MS%20Data%20Science%20%40%20UW-Madison&descSize=16&descAlignY=58&descAlign=50" alt="Header" width="100%"/>
 
   <h3>
     🚀 <a href="https://nikhiladyapak.github.io/"><b>View Full Portfolio (nikhiladyapak.github.io)</b></a> 🚀
@@ -40,7 +40,7 @@ I am an **AI Intern at [Ciroos](https://ciroos.ai)** (SF Bay Area), where I eval
 
 I am also a **Master's in Data Science student at the University of Wisconsin-Madison** (GPA 3.68/4.0). Previously, I spent 2+ years as a **Senior Software Engineer (AI Systems)** at **Bosch (BGSW)**, working on **MLOps platforms**, **distributed training (Ray on AKS)**, and **scene-understanding pipelines** for Autonomous Driving (ADAS).
 
-> 🎯 **Actively seeking 2027 Full-Time roles in Machine Learning Engineering, ML Systems, Software, MLOps, and Data Science. Available June 2027.**
+> 🎯 **Actively seeking 2027 Full-Time roles: AI Engineer, ML Engineer, Software Engineer (AI/ML, MLOps, Backend, Cloud, SRE), Data Scientist or Data Engineer. Available June 2027.**
 > 📫 Reach me at **nikhiladyapak31@gmail.com**
 
 ---
